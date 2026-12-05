@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en-US" data-mode="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to check if an ERC-20 token is supported by a bridge</title>
+<meta name="description" content="How to check if an ERC-20 token is supported by a bridge: match its source contract to the bridge’s route and destination token.">
+<link rel="canonical" href="https://dailycryptonews.github.io/erc-20-bridge-support-how-to-check-a-token/">
+<meta name="robots" content="index,follow,max-snippet:-1,max-image-preview:large,max-video-preview:-1">
+<meta name="theme-color" content="#ffffff">
+<meta name="author" content="The Blockheight Editors"><meta property="og:type" content="article">
+<meta property="og:site_name" content="Blockheight">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="ERC-20 bridge support: How to check a token">
+<meta property="og:description" content="How to check if an ERC-20 token is supported by a bridge: match its source contract to the bridge’s route and destination token.">
+<meta property="og:url" content="https://dailycryptonews.github.io/erc-20-bridge-support-how-to-check-a-token/">
+<meta property="og:image" content="https://dailycryptonews.github.io/assets/covers/erc-20-bridge-support-how-to-check-a-token-og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="ERC-20 bridge support: How to check a token"><meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="ERC-20 bridge support: How to check a token">
+<meta name="twitter:description" content="How to check if an ERC-20 token is supported by a bridge: match its source contract to the bridge’s route and destination token.">
+<meta property="article:published_time" content="2026-12-05T00:39:31+00:00">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@700&amp;family=Inter:wght@400;500;600;700&amp;family=Space+Mono:wght@400;700&amp;display=swap">
+<link rel="stylesheet" href="/assets/s5a00806c43.css">
+<link rel="icon" href="/assets/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<link rel="alternate" type="application/rss+xml" title="Blockheight" href="/feed.xml"><script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://dailycryptonews.github.io/erc-20-bridge-support-how-to-check-a-token/#webpage",
+      "url": "https://dailycryptonews.github.io/erc-20-bridge-support-how-to-check-a-token/",
+      "name": "How to check if an ERC-20 token is supported by a bridge",
+      "isPartOf": {
+        "@id": "https://dailycryptonews.github.io/#website"
+      },
+      "inLanguage": "en-US"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://dailycryptonews.github.io/erc-20-bridge-support-how-to-check-a-token/#article",
+      "headline": "ERC-20 bridge support: How to check a token",
+      "isAccessibleForFree": true,
+      "description": "How to check if an ERC-20 token is supported by a bridge: match its source contract to the bridge’s route and destination token.",
+      "datePublished": "2026-12-05T00:39:31+00:00",
+      "dateModified": "2026-12-05T00:39:31+00:00",
+      "url": "https://dailycryptonews.github.io/erc-20-bridge-support-how-to-check-a-token/",
+      "mainEntityOfPage": {
+        "@id": "https://dailycryptonews.github.io/erc-20-bridge-support-how-to-check-a-token/#webpage"
+      },
+      "inLanguage": "en-US",
+      "author": {
+        "@id": "https://dailycryptonews.github.io/#org"
+      },
+      "publisher": {
+        "@id": "https://dailycryptonews.github.io/#org"
+      },
+      "wordCount": 369,
+      "image": [
+        {
+          "@type": "ImageObject",
+          "url": "https://dailycryptonews.github.io/assets/covers/erc-20-bridge-support-how-to-check-a-token-16x9.jpg",
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://dailycryptonews.github.io/assets/covers/erc-20-bridge-support-how-to-check-a-token-4x3.jpg",
+          "width": 1200,
+          "height": 900
+        },
+        {
+          "@type": "ImageObject",
+          "url": "https://dailycryptonews.github.io/assets/covers/erc-20-bridge-support-how-to-check-a-token-1x1.jpg",
+          "width": 1200,
+          "height": 1200
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://dailycryptonews.github.io/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "ERC-20 bridge support: How to check a token",
+          "item": "https://dailycryptonews.github.io/erc-20-bridge-support-how-to-check-a-token/"
+        }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://dailycryptonews.github.io/#org",
+      "name": "Blockheight",
+      "url": "https://dailycryptonews.github.io/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://dailycryptonews.github.io/assets/apple-touch-icon.png"
+      },
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://dailycryptonews.github.io/assets/og.jpg",
+        "width": 1200,
+        "height": 630
+      },
+      "publishingPrinciples": "https://dailycryptonews.github.io/editorial-standards/"
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://dailycryptonews.github.io/#website",
+      "name": "Blockheight",
+      "url": "https://dailycryptonews.github.io/",
+      "publisher": {
+        "@id": "https://dailycryptonews.github.io/#org"
+      },
+      "inLanguage": "en-US",
+      "description": "Blockheight reports crypto news: Bitcoin and Ethereum, DeFi protocols, exchanges, stablecoins, regulation, security incidents and market structure."
+    }
+  ]
+}
+</script>
+</head>
+<body data-page="post">
+<a class="s61e7d91" href="#main">Skip to the article</a>
+<header class="s4667490">
+  <div class="s7825b27 s085acb6">
+    <a class="s901b840" href="/">Blockheight</a>
+    <p class="s7d91c17">Crypto markets, protocols, policy</p>
+  </div>
+</header>
+
+<main id="main">
+<article class="s7825b27 sa8bd275">
+  <header class="s769f2c7">
+    <h1 class="s886ff09 sab937f5">ERC-20 bridge support: How to check a token</h1>
+<p class="sc8b1df6">How to check if an ERC-20 token is supported by a bridge: match its source contract to the bridge’s route and destination token.</p>    <p class="s5b3ce67 s484af67"><span>The Blockheight Editors</span><span class="s2fb39ad">·</span><time datetime="2026-12-05T00:39:31+00:00">Dec 5, 2026 · 00:39 UTC</time><span class="s2fb39ad">·</span><span>2 min read</span></p>
+  </header>
+<img width="1200" height="630" fetchpriority="high" class="s05e8fe3 s98e12d5" src="/assets/covers/erc-20-bridge-support-how-to-check-a-token.jpg" alt="ERC-20 bridge support: How to check a token">  <div class="s4eabe60">
+    <p>To check whether an ERC-20 token is supported by a bridge, match its source contract address to the bridge’s official token information for your intended destination. The ticker is a label, while the contract identifies the token; the same ticker can refer to different contracts, and support can vary by route.</p>
+<p>Manta Bridge checks token identity against the selected network route; its <a href="https://dailycryptonews.github.io/manta-bridge-erc-20-token-compatibility-requirements-pairing-checks/">ERC-20 compatibility requirements</a> turn on both values. Before connecting MetaMask, identify the token and the direction of travel between Ethereum Mainnet and Manta Pacific.</p>
+<h2>Match the source contract to the route</h2>
+<p>Find the token’s page on its source network and copy its contract address. Record the ticker and decimals too: these details help you recognize the token, but the address is the key identity check.</p>
+<p>Open the bridge’s official token information and check that the exact source contract is listed for the destination network you plan to use. Check the direction as well. A token listed for travel from Ethereum Mainnet to Manta Pacific may have different support from the reverse route.</p>
+<p>For example, suppose a token you know by the ticker ABC appears on Ethereum Mainnet. Compare its Ethereum contract address with the entry for the route to Manta Pacific. If the entry has a different address, it identifies a different token, even if the ticker matches. Continue only when both the source address and route match your intended transfer.</p>
+<p>For Manta Bridge, Manta’s documented native-bridge listing process uses <em>manta-pacific-mainnet-token-list.json</em>. As of December 2026, Manta’s documentation says adding token information requires submitting a pull request. The file is relevant to checking the documented listing process; confirm the token and route in official bridge information before transferring.</p>
+<h2>Recognize the token on the destination</h2>
+<p>Note the destination representation’s contract address when the bridge lists it. A received ERC-20 may remain invisible in MetaMask until you import its contract address on the destination network as a custom token. Import the destination address, rather than the source address, if you need to display the received token.</p>
+<p>Proceed when the bridge’s listed source contract and route match the asset and direction you intend to use. The destination contract then gives you the address to recognize or import after the transfer.</p>
+  </div>
+  <section class="s7f17d39">
+    <h2 class="s5ba591d sab937f5">Related stories</h2>
+    <ul class="s02fc2ee">
+      <li><a href="/what-is-a-token-allowance-in-a-crypto-wallet/">What is a token allowance in a crypto wallet?</a></li>
+      <li><a href="/acrossbridge-vs-metamask-bridge-which-should-you-use/">Acrossbridge vs MetaMask Bridge — Which Should You Use?</a></li>
+      <li><a href="/how-to-integrate-fermi-swap-into-a-smart-contract-wrapper-flow/">How to integrate Fermi Swap into a smart contract: wrapper flow</a></li>
+      <li><a href="/boj-tests-blockchain-settlement-for-bonds-and-bank-transfers/">BOJ tests blockchain settlement for bonds and bank transfers</a></li>
+    </ul>
+  </section>
+</article>
+</main>
+
+<footer class="sb3ab2f7">
+  <div class="s7825b27 s2fa37d7">
+    <p class="s58367aa">Blockheight</p>
+    <nav class="sc3e5219" aria-label="Site">
+      <ul>
+<li><a href="/">Front page</a></li><li><a href="/about/">Masthead</a></li><li><a href="/privacy/">Privacy &amp; terms</a></li><li><a href="/archive/">All articles</a></li><li><a href="/editorial-standards/">Editorial standards</a></li>      </ul>
+    </nav>
+    <p class="sa2e7243">News and analysis for information, not financial advice.</p>
+    <p class="s7ab9fac">© 2026 Blockheight</p>
+  </div>
+</footer>
+</body>
+</html>
